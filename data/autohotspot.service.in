@@ -1,0 +1,12 @@
+[Unit]
+Description=Auto Hotspot: enable the Wi-Fi hotspot when chosen Bluetooth devices connect
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=@DAEMON_PATH@
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Auto Hotspot
+Comment=Hotspot on when your Bluetooth devices connect
+Exec=autohotspot
+Icon=assets/logo.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true

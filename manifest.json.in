@@ -1,0 +1,15 @@
+{
+    "name": "@APP_ID@",
+    "description": "Turns the Wi-Fi hotspot on when chosen Bluetooth devices connect, and off again when they have been gone for a while.",
+    "architecture": "@CLICK_ARCH@",
+    "title": "Auto Hotspot",
+    "hooks": {
+        "autohotspot": {
+            "apparmor": "autohotspot.apparmor",
+            "desktop": "autohotspot.desktop"
+        }
+    },
+    "version": "0.1.0",
+    "maintainer": "thbpe86 <thbpe86@users.noreply.github.com>",
+    "framework": "@CLICK_FRAMEWORK@"
+}
