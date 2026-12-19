@@ -6,7 +6,17 @@ Requires Ubuntu Touch 24.04.
 
 ## Installation
 
-### With Clickable
+### Download from Releases
+
+Download the `.click` file (arm64) from the [Releases](https://github.com/thbpe86/autohotspot-ut/releases) page, copy it to the phone and run this in a terminal on the phone:
+
+```sh
+sudo click install --user=phablet --allow-unauthenticated autohotspot.thbpe86_*_arm64.click
+```
+
+The app is unconfined: it has to run in the background and switch the hotspot, which a confined app can't do. The installer warns that the package isn't signed. That's expected.
+
+### Build it yourself with Clickable
 
 You need [Clickable](https://clickable-ut.dev) 8.4 or newer and a phone in Developer Mode (**System Settings › About › Developer Mode**) connected over USB.
 
@@ -17,16 +27,6 @@ clickable
 ```
 
 This builds the app, installs it on the phone and starts it.
-
-### Install a .click file on the phone
-
-If you already have a built `autohotspot.thbpe86_*.click` file, copy it to the phone and run this in a terminal on the phone:
-
-```sh
-sudo click install --user=phablet --allow-unauthenticated autohotspot.thbpe86_*_arm64.click
-```
-
-The app is unconfined: it has to run in the background and switch the hotspot, which a confined app can't do. The installer warns that the package isn't signed. That's expected for apps installed outside the OpenStore.
 
 ## How to use it
 
